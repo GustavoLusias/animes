@@ -8,6 +8,19 @@
   },
   "animes": [
     {
+      "titulo": "Overgeared",
+      "categoria": "Fantasia",
+      "generos": [
+        "Fantasia",
+        "Ação",
+        "Comédia"
+      ],
+      "capa": "img/overgeared.jpg",
+      "opiniao": "A família deve 80 milhões de ienes, e ele diz que ganhou o dinheiro jogando. Ninguém acredita... até ele mostrar a conta.",
+      "video": "https://www.youtube.com/shorts/aox5r_c4Q2E",
+      "data": "2026-12-23"
+    },
+    {
       "titulo": "Ama Ama to Inazuma",
       "categoria": "Slice of life",
       "generos": [
