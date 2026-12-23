@@ -1,5 +1,13 @@
-(function () {
+(async function () {
   const $ = (id) => document.getElementById(id);
+  let SITE, ANIMES;
+  try {
+    const r = await fetch("dados/animes.json", { cache: "no-cache" });
+    ({ site: SITE, animes: ANIMES } = await r.json());
+  } catch (e) {
+    $("lista").innerHTML = `<p class="vazio">Não consegui carregar a lista agora. Tenta de novo daqui a pouco.</p>`;
+    return;
+  }
   $("titulo").textContent = SITE.titulo;
   $("descricao").textContent = SITE.descricao;
   document.title = SITE.titulo;
