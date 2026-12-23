@@ -8,6 +8,19 @@
   },
   "animes": [
     {
+      "titulo": "Ama Ama to Inazuma",
+      "categoria": "Slice of life",
+      "generos": [
+        "Slice of life",
+        "Culinária",
+        "Família"
+      ],
+      "capa": "",
+      "opiniao": "O anime mais fofo que eu já vi. Um pai que não sabe cozinhar, uma filha com saudade de comida de verdade e um arroz que muda tudo.",
+      "video": "https://www.youtube.com/shorts/e3i3xhu5WtA",
+      "data": "2026-12-23"
+    },
+    {
       "titulo": "Fuufu Ijou, Koibito Miman",
       "categoria": "Romance",
       "generos": [
