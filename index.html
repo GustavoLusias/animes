@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Animes que o Shin já comentou</title>
+<meta name="claude:search" content="Site simples com a lista de animes comentados em vídeos curtos, separados por gênero. Tem busca, filtros por gênero e cartões com capa, opinião curta e link para o vídeo. Visual escuro com destaque amarelo e um mascote.">
+<meta name="description" content="Todos os animes que o Shin já comentou em vídeo, separados por gênero.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topo">
+  <img class="mascote" src="img/shin.png" alt="Mascote do Shin">
+  <div>
+    <h1 id="titulo"></h1>
+    <p id="descricao"></p>
+    <div class="links" id="links"></div>
+  </div>
+</header>
+
+<nav class="filtros">
+  <input id="busca" type="search" placeholder="Procurar anime..." aria-label="Procurar anime">
+  <div class="chips" id="chips"></div>
+</nav>
+
+<main id="lista"></main>
+
+<footer>Feito pelo Shin · atualizado sempre que sai Short novo</footer>
+
+<script src="animes.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
