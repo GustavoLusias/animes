@@ -11,10 +11,12 @@
       "titulo": "Overgeared",
       "categoria": "Fantasia",
       "generos": [
-        "Fantasia"
+        "Fantasia",
+        "Ação",
+        "Comédia"
       ],
-      "capa": "",
-      "opiniao": "Cena do episódio 5 com a dublagem brasileira, sem narrador: a dívida de 80 milhões de ienes, ele ganhou dinheiro jogando e a família não acredita.",
+      "capa": "img/overgeared.jpg",
+      "opiniao": "A família deve 80 milhões de ienes, e ele diz que ganhou o dinheiro jogando. Ninguém acredita... até ele mostrar a conta.",
       "video": "https://www.youtube.com/shorts/aox5r_c4Q2E",
       "data": "2026-12-23"
     },
