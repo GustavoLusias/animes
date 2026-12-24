@@ -8,6 +8,17 @@
   },
   "animes": [
     {
+      "titulo": "Overgeared",
+      "categoria": "Fantasia",
+      "generos": [
+        "Fantasia"
+      ],
+      "capa": "",
+      "opiniao": "Cena do episódio 5 com a dublagem brasileira, sem narrador: a dívida de 80 milhões de ienes, ele ganhou dinheiro jogando e a família não acredita.",
+      "video": "https://www.youtube.com/shorts/aox5r_c4Q2E",
+      "data": "2026-12-23"
+    },
+    {
       "titulo": "Ama Ama to Inazuma",
       "categoria": "Slice of life",
       "generos": [
