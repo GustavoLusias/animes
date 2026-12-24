@@ -8,6 +8,19 @@
   },
   "animes": [
     {
+      "titulo": "Akashic Records",
+      "categoria": "Fantasia",
+      "generos": [
+        "Fantasia",
+        "Ação",
+        "Comédia"
+      ],
+      "capa": "img/akashic.jpg",
+      "opiniao": "Ela desafiou o professor para um duelo, e ele aceitou todo confiante. Não durou muito...",
+      "video": "https://www.youtube.com/shorts/7TIZAZ-XoKQ",
+      "data": "2026-12-24"
+    },
+    {
       "titulo": "Overgeared",
       "categoria": "Fantasia",
       "generos": [
