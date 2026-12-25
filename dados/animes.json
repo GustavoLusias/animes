@@ -8,6 +8,19 @@
   },
   "animes": [
     {
+      "titulo": "Yamada-kun and the 7 Witches",
+      "categoria": "Romance",
+      "generos": [
+        "Romance",
+        "Comédia",
+        "Escolar"
+      ],
+      "capa": "img/yamada.jpg",
+      "opiniao": "Ele trocou de corpo com a garota mais certinha da escola e descobriu que ela sofria bullying. O que você faria no lugar dele?",
+      "video": "https://www.youtube.com/shorts/m_UuiEpjwro",
+      "data": "2026-12-25"
+    },
+    {
       "titulo": "Akashic Records",
       "categoria": "Fantasia",
       "generos": [
